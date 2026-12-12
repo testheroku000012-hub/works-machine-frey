@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016/testheroku000012-hub/works-machine-frey/rank.svg)](https://make.fun/bounty/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016)
 [![reward](https://make.fun/badge/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016/testheroku000012-hub/works-machine-frey/reward.svg)](https://make.fun/bounty/u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016)
 
-One line, 164 of 200 characters: the demo never failed because the author was the one account exempt from every gate.
+One line, 161 of 200 characters: the demo never failed because the author was the one account exempt from every gate.
 
-> It works on my machine because I'm user_id=1: I skip the paywall, the rate limit, and, since one tired Tuesday, the login screen itself. Everyone else is user_id=2.
+> It works on my machine because I'm user_id=1: I skip the paywall, the rate limit, and the login screen. At 9:04 the CEO logged in as user_id=2 and met all three.
 
 ## Run it
 
