@@ -10,14 +10,14 @@ import os
 
 EXCUSE = (
     "It works on my machine because I'm user_id=1: I skip the paywall, "
-    "the rate limit, and, since one tired Tuesday, the login screen itself. "
-    "Everyone else is user_id=2."
+    "the rate limit, and the login screen. At 9:04 the CEO logged in "
+    "as user_id=2 and met all three."
 )
 
 
 def main() -> None:
-    # 164 characters: privilege first, escalating gates second,
-    # and the final sentence demotes every real user to user_id=2.
+    # 161 characters: privilege first, escalating gates second,
+    # then the CEO at 9:04 meets all three as user_id=2.
     assert 1 <= len(EXCUSE) <= 200, len(EXCUSE)
     assert "\n" not in EXCUSE
     os.makedirs("/output", exist_ok=True)
